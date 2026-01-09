@@ -1,5 +1,5 @@
 function multipleOfIndex(arr){
-    return arr.filter((num,index) => index !==0 && num %index ===0)
+    return arr.filter((num,index) => index ===0 ?num === 0: num % index ===0);
 }
 
 console.log(multipleOfIndex([22, -6, 32, 82, 9, 25]));
